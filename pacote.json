@@ -1,0 +1,21 @@
+{
+    "name": "aula-1-backend",
+    "version": "1.0.0",
+    "description": "Sistema de gerenciamento",
+    "main": "index.js",
+    "scripts": {
+        "start": "node index.js",
+        "dev": "node --watch index.js",
+        "info": "node sistema.sj",
+        "calc": "node calculadora.js"
+    },
+    "keywords": [
+        "padaria",
+        "nodejs",
+        "backend",
+        "sistema",
+        "gerenciamento"
+    ],
+    "author": "Seiji",
+    "license": "MIT"
+}
